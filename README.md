@@ -2,7 +2,7 @@
 
 Ich baue Webseiten, kleine Apps und Abläufe die im altag aufkommen (Arbetiswelt bis Privat) , die die Arbeit selbst erledige.  Wobei der Einsatz von KI im Vordergrund ist.  
 
-Mit [kiwebseiten.net](https://kiwebseiten.net) habe ich ein autonomes System gebaut. Es nimmt Kundenanfragen an, macht das Marketing und führt die Aufgabe selbst aus. 
+Mit [kiwebseiten.net](https://kiwebseiten.net) habe ich ein autonomes System gebaut. Es nimmt Kundenanfragen an, macht das Marketing und führt die Anfragen selbst aus und liefert das fertige Produkt.  
 
 ## projekte
 
