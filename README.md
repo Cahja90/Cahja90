@@ -15,6 +15,7 @@ Aktuelles Projekt:
 
 
 ## SI-A – Assistent fürs Handy
+(Super Intelligence - Assistent) 
 
 SI-A ist ein Assistent für Android. Er hilft Menschen, die wenig Erfahrung mit dem Handy und mit künstlicher Intelligenz haben, und erledigt den Alltag direkt auf dem Gerät. 
 SI-A hat vollen Zugriff auf das Android Handy und sieht was gerade auf dem Bildschirm passiert.
