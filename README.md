@@ -13,4 +13,4 @@ Mit [kiwebseiten.net](https://kiwebseiten.net) habe ich ein autonomes System geb
 
 Aktuelles Projekt:
 
-SI-A Assistent. Android APP mit KI Zugang durch API Key. Persönlicher Handy Assistent.
+Voice Agent Support für kiwebseit.net ausbauen.
