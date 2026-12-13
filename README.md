@@ -11,3 +11,6 @@ Mit [kiwebseiten.net](https://kiwebseiten.net) habe ich ein autonomes System geb
 - [carokitchen](https://github.com/Cahja90/carokitchen) — Küchen APP mit KI für das helfen beim Organisieren der Küchen Artikel zuhause. MHD-Warnung, Kassenbon Scannen, Gerichte mit den vorhanden Produkten zusammen stellen. 
 - [autonome-pipeline](https://github.com/Cahja90/autonome-pipeline) — von der Quelle zur fertigen Seite, von Youtube Video zu einer Visuellen Datenbank.(RAG) Jeder Youtube Kanal wird zur Wissensdatenbank 
 
+Aktuelles Projekt:
+
+SI-A Assistent. Android APP mit KI Zugang durch API Key. Persönlicher Handy Assistent.
