@@ -1,6 +1,6 @@
 
 
-Ich baue Webseiten, kleine Apps und Abläufe die im Altag aufkommen (Arbeitswelt bis Privat) , die die Arbeit selbst erledigen.  Wobei der Einsatz von KI im Vordergrund ist.  
+Ich baue Webseiten, kleine Apps und Autonome KI Abläufe die im Altag aufkommen (Arbeitswelt bis Privat) , die die Arbeit selbst erledigen.  Wobei der Einsatz von KI beim Programieren im Vordergrund ist.  
 
 Mit [kiwebseiten.net](https://kiwebseiten.net) habe ich ein autonomes System gebaut. Es nimmt Kundenanfragen an, macht das Marketing und führt die Anfragen selbst aus und liefert das fertige Produkt.  
 
